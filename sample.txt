@@ -1,0 +1,12 @@
+STUDENT INFORMATION
+
+Name: Kamali
+Department: Information Technology
+College: Agni College of Technology
+Year: Final Year
+CGPA: 8.6
+
+COURSE DETAILS
+
+Subject: Data Analytics
+Topics: Excel, SQL, Python, Power BI

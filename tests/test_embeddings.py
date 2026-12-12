@@ -1,0 +1,24 @@
+from pathlib import Path
+import sys
+
+project_folder = Path(__file__).resolve().parent.parent
+sys.path.append(str(project_folder))
+
+from src.pdf_reader import read_pdf
+from src.text_chunker import split_text
+from src.embedding_generator import generate_embeddings
+
+pdf_path = project_folder / "documents" / "sample.pdf"
+
+text = read_pdf(pdf_path)
+
+chunks = split_text(text)
+
+embeddings = generate_embeddings(chunks)
+
+print("TOTAL CHUNKS:", len(chunks))
+print("TOTAL EMBEDDINGS:", len(embeddings))
+print("VECTOR DIMENSIONS:", len(embeddings[0]))
+
+print("\nFIRST EMBEDDING:")
+print(embeddings[0][:10])
